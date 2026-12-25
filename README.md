@@ -7,7 +7,6 @@ A full-stack Mini Social Media Feed built using React + Vite for the frontend an
 Users can:
 
 * Create posts
-* Upload images
 * Like posts
 * Edit posts
 * Delete posts
@@ -36,7 +35,6 @@ Users can:
 
 * Dark themed UI
 * Create social media style posts
-* Upload photos with posts
 * Like functionality
 * Edit existing posts
 * Delete posts
@@ -152,7 +150,7 @@ GitLab: https://code.swecha.org/Sathwiknaag12
 * Real database deployment
 * Profile pages
 * Real-time updates
-* Cloud image storage
+* Photo uploads
 
 ---
 
